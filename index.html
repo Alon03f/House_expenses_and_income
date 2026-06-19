@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>בית משותף | לוח בקרה</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="dashboard">
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar container">
+      <a class="brand" href="index.html"><span>בית משותף</span><small>ניהול הוצאות זוגי</small></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="פתיחת תפריט">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a class="active" href="index.html">סיכום</a>
+        <a href="pages/income.html">הכנסות</a>
+        <a href="pages/expenses.html">הוצאות</a>
+        <a href="pages/savings.html">חסכונות</a>
+        <a href="pages/charts.html">גרפים</a>
+        <a href="pages/history.html">היסטוריה</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle">מצב לילה</button>
+    </nav>
+  </header>
+
+  <main class="container page-shell">
+    <section class="hero card reveal">
+      <div>
+        <p class="eyebrow">תמונה חודשית ברורה</p>
+        <h1>כל ההכנסות, ההוצאות והחסכונות של הבית במקום אחד.</h1>
+        <p>מערכת אישית ונקייה שמרכזת את הנתונים שלכם, מציגה יתרה חודשית, יחס חיסכון, קטגוריות מובילות ותמונת מצב זוגית.</p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn primary" href="pages/expenses.html">הוספת הוצאה</a>
+        <a class="btn soft" href="pages/income.html">הוספת הכנסה</a>
+      </div>
+    </section>
+
+    <section class="grid stats-grid reveal">
+      <article class="stat-card"><span>הכנסות החודש</span><strong id="totalIncome">₪0</strong></article>
+      <article class="stat-card"><span>הוצאות החודש</span><strong id="totalExpenses">₪0</strong></article>
+      <article class="stat-card"><span>חיסכון החודש</span><strong id="totalSavings">₪0</strong></article>
+      <article class="stat-card accent"><span>יתרה פנויה</span><strong id="monthlyBalance">₪0</strong></article>
+    </section>
+
+    <section class="content-grid reveal">
+      <article class="card">
+        <div class="section-title"><h2>חלוקה לפי קטגוריות</h2><a href="pages/charts.html">לכל הגרפים</a></div>
+        <canvas id="categoryChart" height="220"></canvas>
+      </article>
+      <article class="card">
+        <div class="section-title"><h2>פעולות אחרונות</h2><a href="pages/history.html">היסטוריה</a></div>
+        <div id="recentActivity" class="activity-list"></div>
+      </article>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>בית משותף | חסכונות</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body data-page="savings">
+<header class="site-header" id="siteHeader"><nav class="navbar container"><a class="brand" href="../index.html"><span>בית משותף</span><small>ניהול הוצאות זוגי</small></a><button class="menu-toggle" id="menuToggle" aria-label="פתיחת תפריט">☰</button><div class="nav-links" id="navLinks"><a href="../index.html">סיכום</a><a href="income.html">הכנסות</a><a href="expenses.html">הוצאות</a><a href="savings.html">חסכונות</a><a href="charts.html">גרפים</a><a href="history.html">היסטוריה</a></div><button class="theme-toggle" id="themeToggle">מצב לילה</button></nav></header>
+<main class="container page-shell"><section class="card reveal"><div class="section-title"><h1>ניהול חסכונות</h1></div><form id="recordForm" class="form-grid"><div class="field"><label>בעל החיסכון</label><select name="owner"><option>אלון</option><option>ליאור</option><option>משותף</option></select></div><div class="field"><label>שם החיסכון</label><input name="name" required placeholder="קרן חירום"></div><div class="field"><label>סכום</label><input name="amount" type="number" min="0" required></div><div class="field"><label>תאריך</label><input name="date" type="date" required></div><button class="btn primary full">שמירת חיסכון</button></form></section><section class="card reveal" style="margin-top:22px"><h2>רשימת חסכונות</h2><div class="table-wrap"><table><thead><tr><th>בעלים</th><th>שם</th><th>סכום</th><th>תאריך</th><th>פעולה</th></tr></thead><tbody id="recordsBody"></tbody></table></div></section><script src="../js/crud.js"></script></body></html></main>
+<script src="../js/storage.js"></script><script src="../js/ui.js"></script>
